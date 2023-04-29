@@ -1,5 +1,7 @@
 # Vector
 
+`pibot.base.vector.Vector`
+
 A 1-4 component vector
 ...
 

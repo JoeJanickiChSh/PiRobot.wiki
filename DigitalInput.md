@@ -1,5 +1,7 @@
 # DigitalInput
 
+`pibot.base.digitalin.DigitalInput`
+
 An input that returns a boolean value
 ...
 

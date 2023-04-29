@@ -1,5 +1,7 @@
 # Parallel
 
+`pibot.base.commands.parallel.Parallel`
+
 A command that contains a list of commands that all run at the same time in parallel.
 Inherits from `Command`
 

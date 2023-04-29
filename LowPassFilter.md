@@ -1,5 +1,7 @@
 # LowPassFilter
 
+`pibot.base.lpf.LowPassFilter`
+
 A simple multi-pole IIR low-pass filter
 ...
 

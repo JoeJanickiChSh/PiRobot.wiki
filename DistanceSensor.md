@@ -1,5 +1,7 @@
 # DistanceSensor
 
+`pibot.base.distance.DistanceSensor`
+
 A sensor that senses the distance to an object
 
 ## Methods

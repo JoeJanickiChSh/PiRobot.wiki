@@ -1,5 +1,7 @@
 # Sequence
 
+`pibot.base.commands.sequence.Sequence`
+
 A command that contains a list of commands that run sequentially one after the other.
 Inherits from `Command`
 

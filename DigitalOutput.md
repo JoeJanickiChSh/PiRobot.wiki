@@ -1,5 +1,7 @@
 # DigitalOutput
 
+`pibot.base.digitalout.DigitalOutput`
+
 An output that writes a boolean value
 ...
 

@@ -1,5 +1,7 @@
 # PID
 
+`pibot.base.pid.PID`
+
 A basic PID controller
 ...
 

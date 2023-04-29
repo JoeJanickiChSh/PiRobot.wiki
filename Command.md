@@ -1,5 +1,7 @@
 # Command
 
+`pibot.base.commands.command.Command`
+
 An object representing an action. A command runs when scheduled and is interrupted when its condidiont is met.
 A command consists of four functions - initialize, execute, until, and end.
 initialize runs when the command first starts

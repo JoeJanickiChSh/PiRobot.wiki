@@ -1,5 +1,7 @@
 # Motor
 
+`pibot.base.motor.Motor`
+
 A motor
 
 ## Methods

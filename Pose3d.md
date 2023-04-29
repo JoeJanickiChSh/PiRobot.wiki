@@ -1,5 +1,7 @@
 # Pose3d
 
+`pibot.base.pose.Pose3d`
+
 A representation of where an object is in 3D space
 
 ## Methods
@@ -19,16 +21,14 @@ Create a 3D pose
 
  Parameters
 
-- `x : Distance`\
+- `x : Distance, optional`\
 The x position of the object
-- `y : Distance`\
+- `y : Distance, optional`\
 The y position of the object
-- `z : Distance`\
+- `z : Distance, optional`\
 The z position of the object
-- `rotation : Rotation3d`\
+- `rotation : Rotation3d, optional`\
 The rotation of the object
-- `to_pose2d : Pose2d`\
-Project the pose down to 2D space
 
  Returns
 

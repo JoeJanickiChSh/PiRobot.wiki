@@ -73,7 +73,7 @@ Construct a 3 component vector from a color
  Parameters
 
 - `color : tuple[int]`\
-- `A 3-element tuple with integers from [0,255] representing (R,G,B)`\
+A 3-element tuple with integers from [0,255] representing R,G,B
 
  Returns
 
@@ -105,4 +105,4 @@ Return a color from the vector
  Returns
 
 - `color : tuple[int]`\
-- `A 3-element tuple with integers from [0,255] representing (R,G,B)`\
+A 3-element tuple with integers from [0,255] representing R,G,B
